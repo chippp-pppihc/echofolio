@@ -2,7 +2,9 @@
 
 把英语材料照片整理成可校对、可查词、可朗读的学习手账，并通过生词本和拼写训练巩固词汇。
 
-![EchoFolio 学习桌面](docs/images/01-today.png)
+[![EchoFolio 使用演示：点击查看视频](docs/images/demo-poster.png)](docs/media/echofolio-demo.mp4)
+
+🎬 **[观看使用演示](docs/media/echofolio-demo.mp4)** · 约 1 分 20 秒 · 1080p · 中文字幕。展示导入校对、阅读查词、生词整理和拼写训练。
 
 📖 **[查看图文使用说明](使用说明.md)**：从 API 配置、图片导入到朗读查词、生词整理和拼写训练，配有操作截图与编号标注。
 
